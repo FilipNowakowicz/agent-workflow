@@ -1,5 +1,13 @@
 # agent-workflow
 
+> **Archived.** This repo is no longer developed. The agent setup it explored
+> now lives in [nixos-config](https://github.com/FilipNowakowicz/nixos-config):
+> the global instructions, skills and guards both agents (Claude Code and Codex)
+> get in every repo (`home/files/agents/`, `home/profiles/agent-*.nix`), and
+> one learning loop that mines every repo's sessions and opens reviewed PRs in
+> the repo each lesson belongs to (`.agents/learning/`). The results below
+> (security review, attack suite, live canary study) stand as written.
+
 A self-hosted, evidence-gated **agentic development control plane**: skills,
 orchestration, control-plane scripts, schemas, and a learning loop for driving
 coding agents from high-level goals to reviewed PRs — with autonomy *earned from
